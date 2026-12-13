@@ -6,7 +6,7 @@ import { build, preview } from 'astro';
 import { chromium } from 'playwright-core';
 
 const salida = 'public/flyer-wb-hair-studio.pdf';
-const imagen = 'public/og.jpg';
+const imagen = 'public/compartir-wb-hair-studio.jpg';
 const chrome =
   process.env.CHROME_PATH ??
   globSync(join(homedir(), '.cache/ms-playwright/chromium-*/chrome-linux64/chrome')).sort().pop();

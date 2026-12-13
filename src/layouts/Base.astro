@@ -6,8 +6,8 @@ import { servicios, sitio } from '../data/sitio';
 
 const { titulo = `${sitio.nombre} — Barbería en ${sitio.ciudad}` } = Astro.props;
 const canonica = new URL(Astro.url.pathname, Astro.site).href;
-const imagen = new URL('og.jpg', Astro.site).href;
-const imagenAlt = `Logo de ${sitio.nombre} sobre la foto de un corte degradado`;
+const imagen = new URL('compartir-wb-hair-studio.jpg', Astro.site).href;
+const imagenAlt = `Tres cortes hechos en ${sitio.nombre}, barbería en ${sitio.ciudad}`;
 
 // Ficha del negocio para los resultados locales de Google
 const negocio = {
